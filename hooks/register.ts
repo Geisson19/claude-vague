@@ -10,7 +10,7 @@ export const register: Register = on => {
     if (unpainted !== undefined) $.ui.toast(unpainted)
 
     const set = await $.theme.set(LOOK)
-    if (!set.isDrawn) $.ui.status(set.reason)
+    if (!set.isDrawn) $.ui.log(set.reason, { to: 'debug' })
 
     return next(e)
   })
