@@ -1,6 +1,6 @@
 {
   "name": "vague",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Vague, the low-contrast Neovim colorscheme, for the Claude desktop and mobile apps: soft grays and muted pastels, in dark and a light variant of its own. It changes colors and nothing else: no files, commands or network.",
   "author": { "name": "Geisson Ponce", "url": "https://github.com/Geisson19" },
   "homepage": "https://github.com/Geisson19/claude-vague",
